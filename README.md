@@ -1,6 +1,6 @@
-# Zelvak Client – web
+# GalaxyClient – web
 
-Statická stránka klienta **Zelvak Client** (Fabric 1.21.11).
+Statická stránka klienta **GalaxyClient** (Fabric 1.21.11).
 
 ## Co tu je
 

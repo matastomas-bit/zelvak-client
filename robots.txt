@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://matastomas-bit.github.io/zelvak-client/sitemap.xml
+Sitemap: https://galaxyclient-9ed408af.base44.app/sitemap.xml

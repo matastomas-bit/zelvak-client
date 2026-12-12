@@ -1,21 +1,15 @@
 # Galaxy Client
 
-Minecraft Fabric client and launcher for Windows and Android.
+Minecraft Fabric 1.21.11 client and launcher.
 
-**Main site and downloads: https://galaxyclient-9ed408af.base44.app/**
+**Main site: https://galaxyclient-9ed408af.base44.app/**
 
-## Latest build - 1.3.3
+## Download 1.3.3
 
-| File | Size |
-|---|---|
-| GalaxyClient.exe (Windows launcher) | 73.5 MB |
-| galaxy-client.jar (Fabric 1.21.11 mod) | 1.7 MB |
-| ZelvakMobile.apk (Android) | 35.0 MB |
+| File | Size | Link |
+|---|---|---|
+| GalaxyClient.exe (Windows) | 73.5 MB | [Download](https://github.com/matastomas-bit/zelvak-client/releases/latest/download/GalaxyClient.exe) |
+| galaxy-client.jar (Fabric mod) | 1.7 MB | [Download](https://github.com/matastomas-bit/zelvak-client/releases/latest/download/galaxy-client.jar) |
+| SHA256.txt | - | [Checksums](https://github.com/matastomas-bit/zelvak-client/releases/latest/download/SHA256.txt) |
 
-SHA-256 checksums are in [SHA256.txt](./SHA256.txt).
-
-- Base Finder, schematics, WorldEdit CUI
-- HUD editor, 122 modules, Legit and Hack modes
-- Discord Rich Presence, Spotify, waypoints, friends
-
-Contact: galaxyclient.gg@gmail.com
+Web: https://matastomas-bit.github.io/zelvak-client/
